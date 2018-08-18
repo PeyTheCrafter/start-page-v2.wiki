@@ -4,3 +4,6 @@ Let's see how directories are designed. For this, we present a general scheme.
 * resources
   * background
   * logos
+
+
+***
